@@ -1,0 +1,396 @@
+release,participant_id,channel,band,caught_sub,criteria_sub,samples_replaced,values,caught_orig,criteria_orig
+R1,NDARAP359UM6,E67,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,101718,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R1,NDARBD879MBX,E126,"[30 s, whole)",True,bad_by_flat,164727,-220853.421875,True,bad_by_flat
+R1,NDARCJ594BWQ,E36,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARCJ594BWQ,E47,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARCJ594BWQ,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARCJ594BWQ,E120,"[5, 30) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,11328,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R1,NDARCR499NE4,E49,"[1, 5) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_psd,1097,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_psd
+R1,NDARCR499NE4,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARFT581ZW5,E33,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARFT581ZW5,E67,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,3761,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R1,NDARFT581ZW5,E111,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARGL800LDW,E49,"[1, 5) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,2051,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R1,NDARGL800LDW,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARMU053YEU,E67,"[30 s, whole)",True,bad_by_flat,162790,193893.78125,True,bad_by_flat
+R1,NDARRP818DWL,E67,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,42191,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R1,NDARRP818DWL,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E12,"[1, 5) s",True,bad_by_deviation;bad_by_psd,1861,193893.78125,True,bad_by_deviation;bad_by_psd
+R1,NDARTP313AGH,E30,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E33,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E47,"[30 s, whole)",True,bad_by_flat,146212,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E67,"[30 s, whole)",True,bad_by_flat,171515,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E70,"[5, 30) s",True,bad_by_correlation;bad_by_psd,6044,193893.78125,True,bad_by_correlation;bad_by_psd
+R1,NDARTP313AGH,E111,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E118,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARTP313AGH,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARUN300FG1,E126,"[30 s, whole)",True,bad_by_flat,140050,-220853.421875,True,bad_by_flat
+R1,NDARVB297WUM,E49,"[1, 5) s",True,bad_by_deviation;bad_by_psd,3403,193893.78125,True,bad_by_deviation;bad_by_psd
+R1,NDARVB297WUM,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARVU683CTN,E18,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,61501,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R1,NDARVU683CTN,E67,"[30 s, whole)",True,bad_by_flat,245998,193893.78125,True,bad_by_flat
+R1,NDARVU683CTN,E127,"[30 s, whole)",True,bad_by_flat,241182,193893.78125,True,bad_by_flat
+R1,NDARWV405ZW0,E30,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARWV405ZW0,E60,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,93335,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R1,NDARWV405ZW0,E67,"[30 s, whole)",True,bad_by_flat,171860,193893.78125,True,bad_by_flat
+R1,NDARWV405ZW0,E104,"[1, 5) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_psd,1099,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_psd
+R1,NDARWV405ZW0,E111,"[30 s, whole)",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,70385,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R1,NDARWV405ZW0,E118,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARWV405ZW0,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R1,NDARXR965TFK,E117,"[30 s, whole)",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,77287,220853.390625,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R1,NDARYY218LU2,E126,"[30 s, whole)",True,bad_by_flat,502966,-220853.421875;220853.390625,True,bad_by_flat
+R2,NDARBU607ZZ3,E67,"[30 s, whole)",True,bad_by_flat,180059,193893.78125,True,bad_by_flat
+R2,NDARBU607ZZ3,E113,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,2363,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDARCZ770BRG,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARCZ770BRG,E113,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,22083,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDAREM500WWH,E126,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,33897,-220853.421875,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDARFT305CG1,E126,"[30 s, whole)",True,bad_by_flat,197964,220853.390625,True,bad_by_flat
+R2,NDARGH775KF5,E48,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARGH775KF5,E117,"[30 s, whole)",True,bad_by_flat,196450,193893.78125,True,bad_by_flat
+R2,NDARHM421JUP,E113,"[30 s, whole)",True,bad_by_flat,116392,193893.78125,True,bad_by_flat
+R2,NDARJA157YB3,E7,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARJA157YB3,E24,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARJA157YB3,E26,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARJA157YB3,E58,"[5, 30) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,20255,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R2,NDARJA157YB3,E74,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARJA157YB3,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARMT732GKM,E126,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,301361,-220853.421875;220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDARRV480PU1,E48,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,49817,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDARYD195BDH,E126,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,85805,-220853.421875;220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R2,NDARYZ909VND,E67,"[30 s, whole)",True,bad_by_flat,108958,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E18,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E37,"[30 s, whole)",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,38488,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R2,NDARZL855WVA,E42,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E48,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E103,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E122,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZL855WVA,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R2,NDARZW930MF2,E126,"[30 s, whole)",True,bad_by_flat,182656,220853.390625,True,bad_by_flat
+R4,NDARDV222JZ6,E74,"[1, 5) s",True,bad_by_psd,2036,220853.390625,True,bad_by_psd
+R4,NDARDV222JZ6,E113,"[30 s, whole)",True,bad_by_flat,209627,220853.390625,True,bad_by_flat
+R4,NDARFK027LB0,E14,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARFK027LB0,E26,"[30 s, whole)",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,63092,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R4,NDARFK027LB0,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARFK027LB0,E82,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARFK027LB0,E113,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,88605,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARGA507DCC,E119,"[30 s, whole)",True,bad_by_flat,128581,220853.390625,True,bad_by_flat
+R4,NDARGG539YGN,E67,"[30 s, whole)",True,bad_by_flat,153961,193893.78125,True,bad_by_flat
+R4,NDARGG539YGN,E113,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,60128,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARHG188YE9,E27,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,4857,-220853.421875,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARHG188YE9,E38,"[30 s, whole)",True,bad_by_flat,147386,-220853.421875,True,bad_by_flat
+R4,NDARHG188YE9,E50,"[30 s, whole)",True,bad_by_correlation,62874,-220853.421875,True,bad_by_correlation
+R4,NDARHG188YE9,E108,"[30 s, whole)",True,bad_by_correlation,41250,-220853.421875,True,bad_by_correlation
+R4,NDARJL861WTP,E49,"[30 s, whole)",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,83417,220853.390625,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R4,NDARJL861WTP,E119,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,1424,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARJL861WTP,E126,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,4889,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARJL861WTP,E127,"[5, 30) s",True,bad_by_deviation;bad_by_psd,4595,220853.390625,True,bad_by_deviation;bad_by_psd
+R4,NDARLJ334YD0,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARLJ334YD0,E82,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,21090,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARLJ334YD0,E113,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,1217,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARLJ334YD0,E127,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,20710,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARMB216LA6,E48,"[30 s, whole)",True,bad_by_flat,168576,220853.390625,True,bad_by_flat
+R4,NDARMB216LA6,E119,"[30 s, whole)",True,bad_by_flat,109033,220853.390625,True,bad_by_flat
+R4,NDARNM147CG2,E119,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,55677,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARWW480TU2,E50,"[30 s, whole)",True,bad_by_flat,79905,220853.390625,True,bad_by_flat
+R4,NDARXF358XGE,E67,"[30 s, whole)",True,bad_by_flat,134414,193893.78125,True,bad_by_flat
+R4,NDARXF358XGE,E82,"[30 s, whole)",True,bad_by_flat,163785,193893.78125,True,bad_by_flat
+R4,NDARXF358XGE,E113,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,28536,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARYF085LZQ,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARYF085LZQ,E113,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R4,NDARYF085LZQ,E127,"[30 s, whole)",True,bad_by_flat,92279,193893.78125,True,bad_by_flat
+R4,NDARYN174NPH,E119,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,36305,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R4,NDARYY664KHF,E8,"[30 s, whole)",True,bad_by_flat,152656,193893.78125,True,bad_by_flat
+R5,NDARAX358NB5,E67,"[30 s, whole)",True,bad_by_flat,170627,193893.78125,True,bad_by_flat
+R5,NDARBE103DHM,E8,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,67501,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARBE103DHM,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R5,NDARCD661GL0,E67,"[30 s, whole)",True,bad_by_flat,100366,193893.78125,True,bad_by_flat
+R5,NDARJM296MDW,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R5,NDARJM296MDW,E119,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,66537,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARJM296MDW,E127,"[1, 5) s",True,bad_by_deviation;bad_by_psd,543,193893.78125,True,bad_by_deviation;bad_by_psd
+R5,NDARKZ634RVX,E1,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARKZ634RVX,E127,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,2008,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARPD855ARC,E2,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARPD855ARC,E14,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARPD855ARC,E48,"[30 s, whole)",True,bad_by_flat,100480,-220853.421875,True,bad_by_flat
+R5,NDARPD855ARC,E56,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARPD855ARC,E69,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARPD855ARC,E81,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARPL596YTD,E67,"[30 s, whole)",True,bad_by_flat,114825,193893.78125,True,bad_by_flat
+R5,NDARRY538NE1,E67,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,182529,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARUB962AXN,E8,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,33524,220853.390625,True,bad_by_deviation;bad_by_psd
+R5,NDARUB962AXN,E94,"[30 s, whole)",True,bad_by_flat,172032,220853.390625,True,bad_by_flat
+R5,NDARUB962AXN,E108,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R5,NDARWK983JFE,E1,"[1, 5) s",False,,666,193893.78125,False,
+R5,NDARWK983JFE,E2,"[1, 5) s",False,,657,193893.78125,False,
+R5,NDARWK983JFE,E3,"[1, 5) s",False,,675,193893.78125,False,
+R5,NDARWK983JFE,E4,"[1, 5) s",True,bad_by_psd,690,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E5,"[1, 5) s",False,,686,193893.78125,False,
+R5,NDARWK983JFE,E6,"[1, 5) s",False,,675,193893.78125,False,
+R5,NDARWK983JFE,E7,"[1, 5) s",False,,689,193893.78125,False,
+R5,NDARWK983JFE,E8,"[1, 5) s",True,bad_by_deviation,709,193893.78125,True,bad_by_deviation
+R5,NDARWK983JFE,E9,"[1, 5) s",False,,686,193893.78125,False,
+R5,NDARWK983JFE,E10,"[1, 5) s",False,,688,193893.78125,False,
+R5,NDARWK983JFE,E11,"[1, 5) s",True,bad_by_psd,668,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E12,"[1, 5) s",True,bad_by_psd,686,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E13,"[1, 5) s",False,,674,193893.78125,False,
+R5,NDARWK983JFE,E14,"[1, 5) s",False,,670,193893.78125,False,
+R5,NDARWK983JFE,E15,"[1, 5) s",True,bad_by_psd,689,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E16,"[1, 5) s",True,bad_by_psd,683,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E17,"[1, 5) s",True,bad_by_psd,671,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E18,"[1, 5) s",False,,673,193893.78125,False,
+R5,NDARWK983JFE,E19,"[1, 5) s",False,,665,193893.78125,False,
+R5,NDARWK983JFE,E20,"[1, 5) s",False,,676,193893.78125,False,
+R5,NDARWK983JFE,E21,"[1, 5) s",False,,672,193893.78125,False,
+R5,NDARWK983JFE,E22,"[1, 5) s",True,bad_by_psd,671,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E23,"[1, 5) s",True,bad_by_psd,666,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E24,"[1, 5) s",False,,673,193893.78125,False,
+R5,NDARWK983JFE,E25,"[1, 5) s",False,,687,193893.78125,False,
+R5,NDARWK983JFE,E26,"[1, 5) s",True,bad_by_psd,678,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E27,"[1, 5) s",False,,680,193893.78125,False,
+R5,NDARWK983JFE,E28,"[1, 5) s",False,,601,193893.78125,False,
+R5,NDARWK983JFE,E29,"[1, 5) s",False,,663,193893.78125,False,
+R5,NDARWK983JFE,E30,"[1, 5) s",False,,685,193893.78125,False,
+R5,NDARWK983JFE,E31,"[1, 5) s",False,,680,193893.78125,False,
+R5,NDARWK983JFE,E32,"[1, 5) s",False,,679,193893.78125,False,
+R5,NDARWK983JFE,E33,"[1, 5) s",False,,670,193893.78125,False,
+R5,NDARWK983JFE,E34,"[1, 5) s",False,,686,193893.78125,False,
+R5,NDARWK983JFE,E35,"[1, 5) s",False,,679,193893.78125,False,
+R5,NDARWK983JFE,E36,"[1, 5) s",False,,694,193893.78125,False,
+R5,NDARWK983JFE,E37,"[1, 5) s",False,,677,193893.78125,False,
+R5,NDARWK983JFE,E38,"[1, 5) s",False,,673,193893.78125,False,
+R5,NDARWK983JFE,E39,"[1, 5) s",False,,670,193893.78125,False,
+R5,NDARWK983JFE,E40,"[1, 5) s",False,,694,193893.78125,False,
+R5,NDARWK983JFE,E41,"[1, 5) s",False,,649,193893.78125,False,
+R5,NDARWK983JFE,E42,"[1, 5) s",False,,672,193893.78125,False,
+R5,NDARWK983JFE,E43,"[1, 5) s",True,bad_by_psd,678,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E44,"[1, 5) s",False,,663,193893.78125,False,
+R5,NDARWK983JFE,E45,"[1, 5) s",False,,672,193893.78125,False,
+R5,NDARWK983JFE,E46,"[1, 5) s",False,,644,193893.78125,False,
+R5,NDARWK983JFE,E47,"[1, 5) s",False,,673,193893.78125,False,
+R5,NDARWK983JFE,E48,"[1, 5) s",True,bad_by_deviation,655,193893.78125,True,bad_by_deviation
+R5,NDARWK983JFE,E49,"[1, 5) s",True,bad_by_deviation;bad_by_psd,6046,193893.78125,True,bad_by_deviation;bad_by_psd
+R5,NDARWK983JFE,E50,"[1, 5) s",True,bad_by_psd,674,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E51,"[1, 5) s",False,,662,193893.78125,False,
+R5,NDARWK983JFE,E52,"[1, 5) s",False,,663,193893.78125,False,
+R5,NDARWK983JFE,E53,"[1, 5) s",True,bad_by_psd,668,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E54,"[1, 5) s",False,,660,193893.78125,False,
+R5,NDARWK983JFE,E55,"[1, 5) s",False,,666,193893.78125,False,
+R5,NDARWK983JFE,E56,"[30 s, whole)",True,bad_by_correlation,55188,193893.78125,True,bad_by_correlation
+R5,NDARWK983JFE,E57,"[1, 5) s",False,,701,193893.78125,False,
+R5,NDARWK983JFE,E58,"[1, 5) s",False,,658,193893.78125,False,
+R5,NDARWK983JFE,E59,"[1, 5) s",False,,676,193893.78125,False,
+R5,NDARWK983JFE,E60,"[1, 5) s",False,,675,193893.78125,False,
+R5,NDARWK983JFE,E61,"[1, 5) s",False,,657,193893.78125,False,
+R5,NDARWK983JFE,E62,"[1, 5) s",True,bad_by_deviation;bad_by_psd,648,193893.78125,True,bad_by_deviation;bad_by_psd
+R5,NDARWK983JFE,E63,"[1, 5) s",False,,697,193893.78125,False,
+R5,NDARWK983JFE,E64,"[1, 5) s",False,,636,193893.78125,False,
+R5,NDARWK983JFE,E65,"[1, 5) s",False,,643,193893.78125,False,
+R5,NDARWK983JFE,E66,"[1, 5) s",False,,643,193893.78125,False,
+R5,NDARWK983JFE,E67,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,7128,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARWK983JFE,E68,"[1, 5) s",False,,720,193893.78125,False,
+R5,NDARWK983JFE,E69,"[1, 5) s",False,,637,193893.78125,False,
+R5,NDARWK983JFE,E70,"[1, 5) s",True,bad_by_psd,647,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E71,"[1, 5) s",False,,617,193893.78125,False,
+R5,NDARWK983JFE,E72,"[1, 5) s",False,,602,193893.78125,False,
+R5,NDARWK983JFE,E73,"[1, 5) s",True,bad_by_psd,616,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E74,"[1, 5) s",False,,618,193893.78125,False,
+R5,NDARWK983JFE,E75,"[1, 5) s",True,bad_by_psd,659,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E76,"[1, 5) s",False,,717,193893.78125,False,
+R5,NDARWK983JFE,E77,"[1, 5) s",False,,629,193893.78125,False,
+R5,NDARWK983JFE,E78,"[1, 5) s",True,bad_by_psd,641,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E79,"[1, 5) s",False,,668,193893.78125,False,
+R5,NDARWK983JFE,E80,"[1, 5) s",False,,674,193893.78125,False,
+R5,NDARWK983JFE,E81,"[1, 5) s",False,,679,193893.78125,False,
+R5,NDARWK983JFE,E82,"[1, 5) s",False,,648,193893.78125,False,
+R5,NDARWK983JFE,E83,"[1, 5) s",False,,644,193893.78125,False,
+R5,NDARWK983JFE,E84,"[1, 5) s",False,,664,193893.78125,False,
+R5,NDARWK983JFE,E85,"[1, 5) s",True,bad_by_psd,659,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E86,"[1, 5) s",True,bad_by_psd,639,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E87,"[1, 5) s",False,,664,193893.78125,False,
+R5,NDARWK983JFE,E88,"[1, 5) s",False,,659,193893.78125,False,
+R5,NDARWK983JFE,E89,"[1, 5) s",False,,639,193893.78125,False,
+R5,NDARWK983JFE,E90,"[1, 5) s",False,,657,193893.78125,False,
+R5,NDARWK983JFE,E91,"[1, 5) s",False,,605,193893.78125,False,
+R5,NDARWK983JFE,E92,"[1, 5) s",False,,636,193893.78125,False,
+R5,NDARWK983JFE,E93,"[1, 5) s",False,,561,193893.78125,False,
+R5,NDARWK983JFE,E94,"[1, 5) s",False,,614,193893.78125,False,
+R5,NDARWK983JFE,E95,"[1, 5) s",True,bad_by_psd,644,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E96,"[1, 5) s",False,,637,193893.78125,False,
+R5,NDARWK983JFE,E97,"[1, 5) s",False,,600,193893.78125,False,
+R5,NDARWK983JFE,E98,"[1, 5) s",True,bad_by_psd,629,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E99,"[1, 5) s",False,,624,193893.78125,False,
+R5,NDARWK983JFE,E100,"[1, 5) s",False,,600,193893.78125,False,
+R5,NDARWK983JFE,E101,"[1, 5) s",False,,640,193893.78125,False,
+R5,NDARWK983JFE,E102,"[1, 5) s",False,,657,193893.78125,False,
+R5,NDARWK983JFE,E103,"[1, 5) s",False,,639,193893.78125,False,
+R5,NDARWK983JFE,E104,"[1, 5) s",False,,649,193893.78125,False,
+R5,NDARWK983JFE,E105,"[1, 5) s",False,,628,193893.78125,False,
+R5,NDARWK983JFE,E106,"[1, 5) s",False,,573,193893.78125,False,
+R5,NDARWK983JFE,E107,"[1, 5) s",False,,645,193893.78125,False,
+R5,NDARWK983JFE,E108,"[1, 5) s",False,,562,193893.78125,False,
+R5,NDARWK983JFE,E109,"[1, 5) s",False,,557,193893.78125,False,
+R5,NDARWK983JFE,E110,"[1, 5) s",False,,513,193893.78125,False,
+R5,NDARWK983JFE,E111,"[1, 5) s",False,,613,193893.78125,False,
+R5,NDARWK983JFE,E112,"[1, 5) s",False,,609,193893.78125,False,
+R5,NDARWK983JFE,E113,"[1, 5) s",False,,616,193893.78125,False,
+R5,NDARWK983JFE,E114,"[1, 5) s",False,,600,193893.78125,False,
+R5,NDARWK983JFE,E115,"[1, 5) s",False,,632,193893.78125,False,
+R5,NDARWK983JFE,E116,"[1, 5) s",True,bad_by_psd,634,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E117,"[1, 5) s",False,,552,193893.78125,False,
+R5,NDARWK983JFE,E118,"[1, 5) s",True,bad_by_psd,590,193893.78125,True,bad_by_psd
+R5,NDARWK983JFE,E119,"[1, 5) s",False,,536,193893.78125,False,
+R5,NDARWK983JFE,E121,"[1, 5) s",False,,573,193893.78125,False,
+R5,NDARWK983JFE,E123,"[1, 5) s",False,,567,193893.78125,False,
+R5,NDARWK983JFE,E125,"[1, 5) s",False,,524,193893.78125,False,
+R5,NDARWP815VUP,E67,"[30 s, whole)",True,bad_by_flat,172470,193893.78125,True,bad_by_flat
+R5,NDARWP815VUP,E121,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,7087,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R5,NDARWR888KKT,E67,"[30 s, whole)",True,bad_by_flat,158549,193893.78125,True,bad_by_flat
+R6,NDARAE301XTM,E67,"[30 s, whole)",True,bad_by_flat,178758,193893.78125,True,bad_by_flat
+R6,NDARAE301XTM,E123,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARAE301XTM,E124,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARAE877NER,E14,"[30 s, whole)",True,bad_by_flat,175793,220853.390625,True,bad_by_flat
+R6,NDARAE877NER,E126,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,96729,220853.390625,True,bad_by_correlation;bad_by_psd
+R6,NDARAT680GJA,E2,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARAT680GJA,E14,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARAT680GJA,E48,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,12555,-220853.421875,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARAT680GJA,E69,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,21385,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARAT680GJA,E113,"[30 s, whole)",True,bad_by_flat,220769,220853.390625,True,bad_by_flat
+R6,NDARCA578CEB,E56,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARCA578CEB,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARCA578CEB,E107,"[30 s, whole)",True,bad_by_flat,177344,193893.78125,True,bad_by_flat
+R6,NDARCA578CEB,E113,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,92889,193893.78125,True,bad_by_correlation;bad_by_psd
+R6,NDARCJ011TTG,E2,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,42097,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARCJ011TTG,E9,"[1, 5) s",True,bad_by_correlation;bad_by_psd,1324,220853.390625,True,bad_by_correlation;bad_by_psd
+R6,NDARCJ011TTG,E56,"[30 s, whole)",True,bad_by_flat,175632,220853.390625,True,bad_by_flat
+R6,NDARCJ011TTG,E69,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARCJ011TTG,E81,"[30 s, whole)",True,bad_by_flat,142599,220853.390625,True,bad_by_flat
+R6,NDARCJ011TTG,E113,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,14714,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARCJ011TTG,E126,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARCL008HLA,E1,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARCL008HLA,E21,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R6,NDARCL008HLA,E114,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,19278,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARCL008HLA,E119,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,56612,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARCL008HLA,E126,"[30 s, whole)",True,bad_by_flat,169914,220853.390625,True,bad_by_flat
+R6,NDARGE994BMX,E8,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,29841,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARGE994BMX,E11,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E20,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E29,"[30 s, whole)",True,bad_by_flat,145438,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E30,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E56,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E62,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E79,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARGE994BMX,E113,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARNE729PN2,E69,"[30 s, whole)",True,bad_by_flat,139405,220853.390625,True,bad_by_flat
+R6,NDARVP109DF0,E1,"[30 s, whole)",True,bad_by_flat,157078,220853.390625,True,bad_by_flat
+R6,NDARVP109DF0,E119,"[30 s, whole)",True,bad_by_flat,175331,220853.390625,True,bad_by_flat
+R6,NDARWD911WBU,E26,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,58788,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARWD911WBU,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARWM683XYZ,E67,"[30 s, whole)",True,bad_by_flat,197299,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E17,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E26,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E27,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E55,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E67,"[30 s, whole)",True,bad_by_flat,229982,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E105,"[5, 30) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,14123,193893.78125,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R6,NDARXE542EMB,E107,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,100696,193893.78125,True,bad_by_correlation;bad_by_psd
+R6,NDARXE542EMB,E121,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E125,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,5835,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R6,NDARXE542EMB,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R6,NDARXE542EMB,E128,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARAL828WXM,E21,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARAL828WXM,E126,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,2114,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARAL828WXM,E127,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARAN076TPG,E56,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARAN076TPG,E119,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,81717,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARHH819LH3,E1,"[30 s, whole)",True,bad_by_flat,163356,220853.390625,True,bad_by_flat
+R7,NDARHH819LH3,E21,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARHN224TPA,E26,"[30 s, whole)",True,bad_by_flat,148046,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E27,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E46,"[1, 5) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,5725,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARHN224TPA,E55,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E105,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,58963,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARHN224TPA,E107,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E115,"[30 s, whole)",True,bad_by_flat,174089,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E121,"[30 s, whole)",True,bad_by_flat,127035,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E125,"[30 s, whole)",True,bad_by_flat,164989,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARHN224TPA,E128,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E17,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E19,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,87549,193893.78125,True,bad_by_correlation;bad_by_psd
+R7,NDARJJ638NAC,E21,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E27,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E55,"[30 s, whole)",True,bad_by_flat,173978,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E67,"[30 s, whole)",True,bad_by_flat,122949,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E95,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,26808,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARJJ638NAC,E99,"[30 s, whole)",True,bad_by_flat,171574,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E105,"[30 s, whole)",True,bad_by_flat,139978,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E107,"[30 s, whole)",True,bad_by_flat,174314,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E115,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E121,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E125,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARJJ638NAC,E128,"[30 s, whole)",True,bad_by_flat,174219,193893.78125,True,bad_by_flat
+R7,NDARNA660PPK,E2,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E9,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E14,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E26,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E48,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E69,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E81,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNA660PPK,E113,"[1, 5) s",True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd,2023,220853.390625,True,bad_by_deviation;bad_by_hf_noise;bad_by_correlation;bad_by_SNR;bad_by_psd
+R7,NDARNA660PPK,E115,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARNN142WYB,E17,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARNN142WYB,E26,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARNN142WYB,E48,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,25354,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARNN142WYB,E99,"[30 s, whole)",True,bad_by_flat,108489,193893.78125,True,bad_by_flat
+R7,NDARNN142WYB,E105,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARNN142WYB,E127,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARNP643KZH,E51,"[30 s, whole)",True,bad_by_flat,169903,220853.390625,True,bad_by_flat
+R7,NDARTD624AF9,E48,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,78176,193893.78125,True,bad_by_correlation;bad_by_psd
+R7,NDARTD624AF9,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R7,NDARTE159EC4,E1,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,107089,220853.390625,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARTE159EC4,E8,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,98489,220853.390625,True,bad_by_correlation;bad_by_psd
+R7,NDARTE159EC4,E21,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARTE159EC4,E119,"[30 s, whole)",True,bad_by_flat,223064,220853.390625,True,bad_by_flat
+R7,NDARTE159EC4,E126,whole recording,True,bad_by_flat,0,220853.390625,True,bad_by_flat
+R7,NDARUC591FWN,E48,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,34875,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R7,NDARYB743WWX,E56,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,61140,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R8,NDARCR715LEY,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R8,NDARCR715LEY,E48,"[1, 5) s",True,bad_by_deviation;bad_by_psd,1747,193893.78125,True,bad_by_deviation;bad_by_psd
+R8,NDARHD276TYX,E10,"[30 s, whole)",True,bad_by_flat,165512,193893.78125,True,bad_by_flat
+R8,NDARJH910CGX,E67,"[30 s, whole)",True,bad_by_flat,165480,193893.78125,True,bad_by_flat
+R8,NDARJH910CGX,E113,"[30 s, whole)",True,bad_by_flat,165381,193893.78125,True,bad_by_flat
+R8,NDARMR134HUY,E25,"[5, 30) s",True,bad_by_correlation;bad_by_psd,14621,193893.78125,True,bad_by_correlation;bad_by_psd
+R8,NDARMR134HUY,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R8,NDARNT898ZPF,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R8,NDARNT898ZPF,E25,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,5122,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R8,NDARRN047XHC,E25,"[30 s, whole)",True,bad_by_flat,159095,193893.78125,True,bad_by_flat
+R8,NDARRV410KY1,E8,"[30 s, whole)",True,bad_by_flat,201290,193893.78125,True,bad_by_flat
+R8,NDARRV410KY1,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R8,NDARRV410KY1,E25,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,78187,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R8,NDARRV410KY1,E49,"[30 s, whole)",True,bad_by_flat,243349,193893.78125,True,bad_by_flat
+R8,NDARRV410KY1,E107,"[30 s, whole)",True,bad_by_flat,160411,193893.78125,True,bad_by_flat
+R8,NDARRV410KY1,E113,"[30 s, whole)",True,bad_by_flat,167750,193893.78125,True,bad_by_flat
+R8,NDARUD394JAW,E8,"[30 s, whole)",True,bad_by_flat,242587,193893.78125,True,bad_by_flat
+R8,NDARUD394JAW,E17,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,91812,193893.78125,True,bad_by_correlation;bad_by_psd
+R8,NDARUD394JAW,E67,"[30 s, whole)",True,bad_by_flat,242544,193893.78125,True,bad_by_flat
+R8,NDARWE818UA6,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R8,NDARWE818UA6,E95,"[30 s, whole)",True,bad_by_flat,202911,193893.78125,True,bad_by_flat
+R8,NDARWR112FNP,E8,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,121878,193893.78125,True,bad_by_correlation;bad_by_psd
+R8,NDARWR112FNP,E67,"[30 s, whole)",True,bad_by_flat,147093,193893.78125,True,bad_by_flat
+R8,NDARWR112FNP,E107,"[30 s, whole)",True,bad_by_deviation;bad_by_correlation;bad_by_psd,31688,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R9,NDARAH239PGG,E10,"[30 s, whole)",True,bad_by_flat,107934,193893.78125,True,bad_by_flat
+R9,NDARBH728DFK,E48,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R9,NDARBH728DFK,E67,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R9,NDARBH728DFK,E119,"[30 s, whole)",True,bad_by_flat,113021,193893.78125,True,bad_by_flat
+R9,NDARDL389KT5,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R9,NDARDL389KT5,E48,"[30 s, whole)",True,bad_by_flat,172694,193893.78125,True,bad_by_flat
+R9,NDARDY421HTK,E67,"[30 s, whole)",True,bad_by_correlation;bad_by_psd,64435,193893.78125,True,bad_by_correlation;bad_by_psd
+R9,NDARLM877UZM,E48,"[30 s, whole)",True,bad_by_flat,170735,193893.78125,True,bad_by_flat
+R9,NDARPH105ZFF,E10,"[30 s, whole)",True,bad_by_flat,208179,193893.78125,True,bad_by_flat
+R9,NDARPX661BF1,E10,whole recording,True,bad_by_flat,0,193893.78125,True,bad_by_flat
+R9,NDARPX661BF1,E48,"[5, 30) s",True,bad_by_deviation;bad_by_correlation;bad_by_psd,7199,193893.78125,True,bad_by_deviation;bad_by_correlation;bad_by_psd
+R9,NDARTC527WPZ,E56,"[30 s, whole)",True,bad_by_flat,160838,193893.78125,True,bad_by_flat
+R9,NDARTC527WPZ,E67,"[30 s, whole)",True,bad_by_flat,160921,193893.78125,True,bad_by_flat
+R9,NDARTC527WPZ,E107,"[30 s, whole)",True,bad_by_flat,160839,193893.78125,True,bad_by_flat

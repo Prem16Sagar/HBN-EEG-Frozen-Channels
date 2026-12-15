@@ -1,0 +1,6 @@
+group,channels,recordings,flagged_original,flagged_substituted,pct_original,pct_substituted,drop_points,reading
+under 30 s,164,36,70,70,42.68292682926829,42.68292682926829,0.0,did not depend on the extreme value
+"30 s or more, partial",120,77,120,120,100.0,100.0,0.0,did not depend on the extreme value
+"[1, 5) s",141,20,47,47,33.33333333333333,33.33333333333333,0.0,did not depend on the extreme value
+"[5, 30) s",23,21,23,23,100.0,100.0,0.0,did not depend on the extreme value
+"[30 s, whole)",120,77,120,120,100.0,100.0,0.0,did not depend on the extreme value

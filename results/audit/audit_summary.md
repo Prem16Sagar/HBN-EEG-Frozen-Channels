@@ -77,3 +77,9 @@ Conclusion on sample: the fixed queries, in both modes, surface about a dozen el
 | Not reported | 2 |
 | Not determinable | 1 |
 | Not accessible | 2 |
+
+---
+## Update after the third review (December 2026)
+- A10 retrieved: Yasin et al. 2025, Bioengineering 12, 1032 (PMC12562131). Average reference, bad-channel detection/interpolation with method not stated, order not reported. Verified by the first author against section 3 (p. 8).
+- A12 (NeurML, ResearchGate) could be neither retrieved nor attributed; dropped from the table, kept in the screening log.
+- Final table: 11 studies. Detects before referencing 3; no channel-level detection 3; order not reported 3; references before detecting 1; not determinable 1. Four of the eleven report averaging across channels (A05, A08, A09, A10).

@@ -1,0 +1,1 @@
+{"children": 181, "failures": 0, "gates": "G-H1, G-H3, G-H4 passed for every child", "versions": {"numpy": "2.4.6", "scipy": "1.16.3", "pandas": "2.2.3", "fooof": "1.1.1", "mne": "1.13.2"}, "rmin": 0.85, "tolerance": 1e-06, "error_threshold": 0.05, "margin_s": 2.0}

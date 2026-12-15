@@ -9,6 +9,6 @@ authors:
     given-names: "Ruban"
     affiliation: "School of Engineering, St Aloysius (Deemed to be University), Mangaluru, India"
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-01"
-   doi: "10.5281/zenodo.23853910"
+version: "1.1.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.23853910"

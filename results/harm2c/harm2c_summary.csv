@@ -1,0 +1,61 @@
+group,comparison,metric,n,median,ci_low,ci_high,n_gt_0_05,pct_gt_0_05_of_estimable,n_no_estimate
+ALL,frozen_only_vs_correct,inflation_1_110,181,1.0,1.0,1.0,,,
+ALL,frozen_only_vs_correct,inflation_2_40,181,1.0,1.0,1.0,,,
+ALL,frozen_only_vs_correct,exponent_error,179,0.0,0.0,0.0,39.0,21.787709497206706,2.0
+ALL,repaired_vs_correct,inflation_1_110,181,1.0,1.0,1.0,,,
+ALL,repaired_vs_correct,inflation_2_40,181,1.0,1.0,1.0,,,
+ALL,repaired_vs_correct,exponent_error,181,0.0,0.0,0.0,35.0,19.337016574585636,0.0
+ALL,median_vs_correct,inflation_1_110,181,1.0006973796452796,0.9941798948962807,1.0053754194276399,,,
+ALL,median_vs_correct,inflation_2_40,181,1.003762663910089,0.9953536952630729,1.0084299216449317,,,
+ALL,median_vs_correct,exponent_error,181,-0.06956773881026801,-0.07991304090442064,-0.05946496379589772,126.0,69.61325966850829,0.0
+ALL,median_valid_vs_correct,inflation_1_110,181,0.9983560679409268,0.9933831622410149,1.0042496286777352,,,
+ALL,median_valid_vs_correct,inflation_2_40,181,1.0007029082816266,0.9934812320311738,1.006686179546796,,,
+ALL,median_valid_vs_correct,exponent_error,181,-0.06953815943120967,-0.08035701525567962,-0.06257245794572408,126.0,69.61325966850829,0.0
+ALL,median_vs_median_valid,inflation_1_110,181,1.0,1.0,1.0,,,
+ALL,median_vs_median_valid,inflation_2_40,181,1.0,1.0,1.0000366394347129,,,
+ALL,median_vs_median_valid,exponent_error,181,0.0,0.0,0.0,1.0,0.5524861878453039,0.0
+no frozen scalp channel,frozen_only_vs_correct,inflation_1_110,81,1.0,1.0,1.0,,,
+no frozen scalp channel,frozen_only_vs_correct,inflation_2_40,81,1.0,1.0,1.0,,,
+no frozen scalp channel,frozen_only_vs_correct,exponent_error,81,0.0,0.0,0.0,0.0,0.0,0.0
+no frozen scalp channel,repaired_vs_correct,inflation_1_110,81,1.0,1.0,1.0,,,
+no frozen scalp channel,repaired_vs_correct,inflation_2_40,81,1.0,1.0,1.0,,,
+no frozen scalp channel,repaired_vs_correct,exponent_error,81,0.0,0.0,0.0,0.0,0.0,0.0
+no frozen scalp channel,median_vs_correct,inflation_1_110,81,1.000067187471813,0.9913513533314104,1.0053754194276399,,,
+no frozen scalp channel,median_vs_correct,inflation_2_40,81,0.9969230307248792,0.9850627205787945,1.0047242231152338,,,
+no frozen scalp channel,median_vs_correct,exponent_error,81,-0.07401181977526972,-0.09388475696930221,-0.06257245794572408,56.0,69.1358024691358,0.0
+no frozen scalp channel,median_valid_vs_correct,inflation_1_110,81,0.9971048595643329,0.9889958228434446,1.0042496286777352,,,
+no frozen scalp channel,median_valid_vs_correct,inflation_2_40,81,0.9971147101288015,0.9850627205787945,1.0042999677893698,,,
+no frozen scalp channel,median_valid_vs_correct,exponent_error,81,-0.07401181977526972,-0.09388475696930221,-0.06180096330659013,55.0,67.90123456790124,0.0
+no frozen scalp channel,median_vs_median_valid,inflation_1_110,81,1.0,1.0,1.0,,,
+no frozen scalp channel,median_vs_median_valid,inflation_2_40,81,1.0,1.0,1.0,,,
+no frozen scalp channel,median_vs_median_valid,exponent_error,81,0.0,0.0,0.0,0.0,0.0,0.0
+whole-recording frozen scalp channels only,frozen_only_vs_correct,inflation_1_110,45,0.9999726235352571,0.9991121171542,1.0009729816177775,,,
+whole-recording frozen scalp channels only,frozen_only_vs_correct,inflation_2_40,45,0.9997639815442493,0.9987919143682722,1.0007146360646912,,,
+whole-recording frozen scalp channels only,frozen_only_vs_correct,exponent_error,45,-0.00026694643597924284,-0.0007865953637069545,0.00012171289494666837,1.0,2.2222222222222223,0.0
+whole-recording frozen scalp channels only,repaired_vs_correct,inflation_1_110,45,0.9999726235352571,0.9991121171542,1.0009729816177775,,,
+whole-recording frozen scalp channels only,repaired_vs_correct,inflation_2_40,45,0.9997639815442493,0.9987919143682722,1.0007146360646912,,,
+whole-recording frozen scalp channels only,repaired_vs_correct,exponent_error,45,-0.00026694643597924284,-0.0007865953637069545,0.00012171289494666837,1.0,2.2222222222222223,0.0
+whole-recording frozen scalp channels only,median_vs_correct,inflation_1_110,45,1.0025672817363673,0.9913401038561042,1.0116708473649103,,,
+whole-recording frozen scalp channels only,median_vs_correct,inflation_2_40,45,1.0096014116055931,1.0012062591271684,1.0177255155134948,,,
+whole-recording frozen scalp channels only,median_vs_correct,exponent_error,45,-0.07244660142824477,-0.08924043837528828,-0.05427527185389813,32.0,71.11111111111111,0.0
+whole-recording frozen scalp channels only,median_valid_vs_correct,inflation_1_110,45,1.0008193891115633,0.9923432590341931,1.010198633697253,,,
+whole-recording frozen scalp channels only,median_valid_vs_correct,inflation_2_40,45,1.0101521705125645,0.998907339256909,1.0160569903177714,,,
+whole-recording frozen scalp channels only,median_valid_vs_correct,exponent_error,45,-0.07099564411662951,-0.09069602865769966,-0.05417488076136179,32.0,71.11111111111111,0.0
+whole-recording frozen scalp channels only,median_vs_median_valid,inflation_1_110,45,1.0004523163599541,0.9991725064494674,1.0012398546203125,,,
+whole-recording frozen scalp channels only,median_vs_median_valid,inflation_2_40,45,1.0012083449793792,0.9999098975180033,1.003116044423068,,,
+whole-recording frozen scalp channels only,median_vs_median_valid,exponent_error,45,0.0010749215970431436,-0.0002603645886085637,0.0023096046951274207,1.0,2.2222222222222223,0.0
+>=1 episodic frozen scalp channel,frozen_only_vs_correct,inflation_1_110,55,5.9559708027324065,1.5150815352744917,11.617564103617301,,,
+>=1 episodic frozen scalp channel,frozen_only_vs_correct,inflation_2_40,55,6.1756156160680575,1.3263771256463255,10.991343767998867,,,
+>=1 episodic frozen scalp channel,frozen_only_vs_correct,exponent_error,53,0.23104422932540514,0.003548752412016576,0.4213841098354889,38.0,71.69811320754717,2.0
+>=1 episodic frozen scalp channel,repaired_vs_correct,inflation_1_110,55,6.216794646106544,1.3527389773233962,9.246224123780912,,,
+>=1 episodic frozen scalp channel,repaired_vs_correct,inflation_2_40,55,6.216852030503275,1.256821254640826,10.186802816443114,,,
+>=1 episodic frozen scalp channel,repaired_vs_correct,exponent_error,55,-1.390660614930539e-05,-0.004980608546559129,0.027102634499960754,34.0,61.81818181818182,0.0
+>=1 episodic frozen scalp channel,median_vs_correct,inflation_1_110,55,1.0010682828059614,0.9761784642422221,1.0138786358303868,,,
+>=1 episodic frozen scalp channel,median_vs_correct,inflation_2_40,55,1.0064816010143147,0.9814285928069628,1.0213014975820962,,,
+>=1 episodic frozen scalp channel,median_vs_correct,exponent_error,55,-0.06354220619958295,-0.07991304090442064,-0.0500310173948022,38.0,69.0909090909091,0.0
+>=1 episodic frozen scalp channel,median_valid_vs_correct,inflation_1_110,55,1.0008304137878146,0.9797027038981707,1.0091520742244022,,,
+>=1 episodic frozen scalp channel,median_valid_vs_correct,inflation_2_40,55,0.99914978563729,0.9766238288964788,1.0195519299887137,,,
+>=1 episodic frozen scalp channel,median_valid_vs_correct,exponent_error,55,-0.06406663161171666,-0.07928343239103808,-0.053327467352536795,39.0,70.9090909090909,0.0
+>=1 episodic frozen scalp channel,median_vs_median_valid,inflation_1_110,55,1.0003410213898878,0.9997756386018484,1.0029370915540556,,,
+>=1 episodic frozen scalp channel,median_vs_median_valid,inflation_2_40,55,1.0001856107957774,0.9991398229127121,1.0022284652651396,,,
+>=1 episodic frozen scalp channel,median_vs_median_valid,exponent_error,55,0.0003305695969415545,-0.0003070727940179818,0.00181317246267243,0.0,0.0,0.0
